@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Study Planner - Contact / Feedback</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/feedback.css">
+</head>
+<body>
+    
+  <main class="container">
+    <section class="feedback-section">
+      <h1>Student Study Planner: Feedback</h1>
+      <p>Have a suggestion for our study planner or found a bug? Let us know below. <em>Note: Feedback records stay in this browser only.</em></p>
+
+      <form id="feedbackForm" novalidate>
+        <!-- Student name -->
+        <div class="form-group">
+          <label for="fullName">Student Name: </label>
+          <input type="text" id="fullName" name="fullName" placeholder="e.g., Juan Dela Cruz" required>
+          <small class="error-msg" id="nameError"></small>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+          <label for="email">Email Address: </label>
+          <input type="email" id="email" name="email" placeholder="e.g., juan@qcu.edu.ph" required>
+          <small class="error-msg" id="emailError"></small>
+        </div>
+
+        <!-- Phone number -->
+        <div class="form-group">
+          <label for="phone">Phone Number: </label>
+          <input type="tel" id="phone" name="phone" placeholder="e.g., 09171234567" required>
+          <small class="error-msg" id="phoneError"></small>
+        </div>
+
+        <!-- Category -->
+        <div class="form-group">
+          <label for="category">Feedback Category: </label>
+          <select id="category" name="category" required>
+            <option value="">Select a category</option>
+            <option value="Task & Deadline Bug">Task &amp; Deadline Bug</option>
+            <option value="Subject Feature Request">Subject Feature Request</option>
+            <option value="Progress Bar / UI Issue">Progress Bar / UI Issue</option>
+            <option value="General Study Planner Feedback">General Study Planner Feedback</option>
+          </select>
+          <small class="error-msg" id="categoryError"></small>
+        </div>
+
+        <!-- Message -->
+        <div class="form-group">
+          <label for="message">Message: </label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your feedback or suggestion here..." required></textarea>
+          <small class="error-msg" id="messageError"></small>
+        </div>
+
+        <!-- Buttons -->
+        <div class="button-group">
+          <button type="submit" id="submitBtn">Submit Feedback</button>
+          <button type="button" id="clearBtn">Clear Form</button>
+        </div>
+
+        <!-- Confirmation box -->
+        <div id="confirmationBox" class="confirmation hidden" role="status"></div>
+      </form>
+    </section>
+
+    <!-- Saved Feedback History (from localStorage) -->
+    <section class="history-section">
+      <h2>Submitted Feedback (Saved in Browser)</h2>
+      <div id="feedbackList"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Student Study Planner | WS101 Web Systems Project</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/feedback.js"></script>
+  
+</body>
+</html>

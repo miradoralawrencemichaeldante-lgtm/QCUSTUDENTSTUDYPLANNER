@@ -1,0 +1,140 @@
+/* Animated rings background */
+@property --r {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+:root {
+  --ring:220px;
+}
+
+body {
+  font-family: "Segeo UI", Arial, sans-serif;
+  color: #fff;
+  background-color: #0a1a6b;
+  background-image: repeating-radial-gradient(
+    circle at 50% 100%,
+    #0b1a5c calc(var(--r)),
+    #1534d6 calc(var(--r) + var(--ring) / 2),
+    #0b1a5c calc(var(--r) + var(--ring)));
+  background-attachment: fixed; 
+  animation: rings 6s linear infinite;
+
+}
+
+@keyframes rings {
+  from { --r: 0px; }
+  to { --r: 220px; }
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+  padding: 50px 16px;
+}
+
+.app-title {
+  margin: 0 0 28px;
+  font-size: 18px;
+  font-weight: 700;
+  opacity: .85;
+}
+
+.form-title {
+  margin: 0 0 18px;
+  font-size: 34px;
+  font-weight: 700;
+  color: #f2f2f2;
+}
+
+.form-group { margin-bottom: 14px; }
+
+.form-group label {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.form-group input {
+  display: block;
+  width: 100%;
+  height: 33px;
+  padding: 0 10px;
+  font-size: 14px;
+  color: #222;
+  background: #fff;
+  border: 1px solid #cfd6f5;
+  border-radius: 10px;
+  outline: none;
+}
+
+.form-group input::placeholder { color: #777; }
+
+.form-group input:focus {
+  border-color: #f6d55c;
+  box-shadow: 0 0 0 2px #f6d55c;
+}
+
+.form-group input.input-error,
+.form-group input.input-error:focus {
+  border-color: #ff4d4d;
+  box-shadow: 0 0 0 2px #ff4d4d;
+}
+
+.btn {
+  margin-top: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: inherit;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  color: #14246e;
+  background: #f6d55c;
+  transition: background-color .2s ease;
+}
+
+.btn-primary:hover { background: #a9751c; 
+color:white ;}
+
+.auth-switch {
+  margin: 18px 0 0;
+  font-size: 16px;
+}
+
+#loginError {
+    color: red;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.auth-switch a {
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: underline;
+  transition: color .2s ease;
+}
+
+.auth-switch a:hover { color: #d4a72c; }
+
+@media (prefers-reduced-motion: reduce) {
+  body { animation: none; }
+}
+
+/* Integration fix (phones only): the container's padding pushed the page 30px wider
+   than a 360px screen. Desktop and tablet looks are unchanged. */
+@media (max-width: 420px) {
+  .auth-container {
+    box-sizing: border-box;
+  }
+}

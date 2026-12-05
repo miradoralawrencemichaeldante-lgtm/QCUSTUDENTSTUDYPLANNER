@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Subject Tasks</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tasks.css">
+</head>
+<body data-protected="true">
+  <main>
+  <p><a href="subjects.html">&larr; Back to Subjects</a></p>
+  <h1 id="subjectTitle">Subject</h1>
+
+  <h2 id="formTitle">Add Task</h2>
+  <form id="taskForm">
+    <p>
+      <label for="taskTitle">Title</label><br>
+      <input type="text" id="taskTitle" required>
+    </p>
+    <p>
+      <label for="taskDescription">Description</label><br>
+      <textarea id="taskDescription" rows="3" cols="30"></textarea>
+    </p>
+    <p>
+      <label for="taskDeadline">Deadline</label><br>
+      <input type="date" id="taskDeadline" required>
+    </p>
+    <p>
+      <label for="taskPriority">Priority</label><br>
+      <select id="taskPriority">
+        <option value="Low">Low</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="High">High</option>
+      </select>
+    </p>
+    <button type="submit" id="saveButton">Add Task</button>
+    <button type="button" id="cancelButton" hidden>Cancel Edit</button>
+  </form>
+
+  <h2>Find and Sort</h2>
+  <label for="taskSearch" class="sr-only">Search tasks by title</label>
+  <input type="text" id="taskSearch" placeholder="Search tasks by title">
+  <label for="taskSort" class="sr-only">Sort tasks</label>
+  <select id="taskSort">
+    <option value="earliest">Deadline: earliest first</option>
+    <option value="latest">Deadline: latest first</option>
+  </select>
+
+  <h2>Tasks</h2>
+  <div id="taskList"></div>
+
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/tasks.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Study Planner - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="home">
+    <section class="home-hero">
+      <h1>Student Study Planner</h1>
+      <p>
+        A simple web system for students to organize their subjects, keep track of tasks
+        and deadlines, and see how much of their work is already done.
+      </p>
+      <div class="home-buttons">
+        <!-- guests see these two -->
+        <a class="home-btn guest-only" href="register.html">Create an account</a>
+        <a class="home-btn outline guest-only" href="login.html">Log in</a>
+        <!-- signed-in users see this one -->
+        <a class="home-btn user-only" href="dashboard.html" hidden>Go to my dashboard</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-title">
+      <h2 id="features-title">What you can do</h2>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Subjects and tasks</h3>
+          <p>Create a folder for each subject, then add, edit, search, sort and delete its tasks.</p>
+          <a href="subjects.html">Open subjects</a>
+        </article>
+        <article class="feature-card">
+          <h3>Dashboard</h3>
+          <p>See your total tasks, how many are done, upcoming deadlines, overdue tasks and your progress.</p>
+          <a href="dashboard.html">Open dashboard</a>
+        </article>
+        <article class="feature-card">
+          <h3>Contact and feedback</h3>
+          <p>Send a suggestion or report a problem with the study planner.</p>
+          <a href="contact.html">Open contact page</a>
+        </article>
+      </div>
+    </section>
+
+    <p class="home-note">
+      This system has no database or server. Accounts, subjects, tasks and feedback are saved
+      in this browser only, so they stay on this device and are not shared with other browsers.
+    </p>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

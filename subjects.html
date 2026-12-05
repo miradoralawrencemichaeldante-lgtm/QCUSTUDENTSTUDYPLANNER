@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Subjects</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tasks.css">
+</head>
+<body data-protected="true">
+  <main>
+  <h1>My Subjects</h1>
+  <p class="data-note">Your subjects and tasks are saved in this browser only, under your account.</p>
+
+  <h2>Create Subject</h2>
+  <form id="subjectForm">
+    <label for="subjectName" class="sr-only">Subject name</label>
+    <input type="text" id="subjectName" placeholder="Subject name" required>
+    <button type="submit">Create Subject</button>
+  </form>
+
+  <h2>Find and Sort</h2>
+  <label for="subjectSearch" class="sr-only">Search subjects</label>
+  <input type="text" id="subjectSearch" placeholder="Search subjects">
+  <label for="subjectSort" class="sr-only">Sort subjects</label>
+  <select id="subjectSort">
+    <option value="recent">Recently created</option>
+    <option value="alphabetical">Alphabetical (A-Z)</option>
+  </select>
+
+  <h2>Subject List</h2>
+  <div id="subjectList"></div>
+
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/subjects.js"></script>
+</body>
+</html>

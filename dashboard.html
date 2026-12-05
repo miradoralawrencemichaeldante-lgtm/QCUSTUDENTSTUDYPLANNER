@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QCU | Student Task Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body data-protected="true">
+
+<main class="container">
+
+    <!-- WELCOME -->
+    <section class="welcome">
+        <div>
+            <h2>Student Dashboard</h2>
+            <p>Stay organized, manage your tasks, and achieve your academic goals.</p>
+        </div>
+        <div class="date-display" id="currentDate"></div>
+    </section>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h2>Welcome to Your Academic Space!</h2>
+        <p>
+            Every task completed brings you one step closer to success.
+            Plan your activities, monitor your progress, and never miss a deadline.
+        </p>
+        <span class="hero-tag">LEARN • ORGANIZE • ACHIEVE</span>
+    </section>
+
+    <!-- STATISTICS -->
+    <h2 class="section-title"> Academic Overview</h2>
+
+    <section class="stats">
+        <div class="stat-card">
+            <div class="stat-icon"></div>
+            <h3 id="totalSubjects">0</h3>
+            <p>Total Subjects</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon"></div>
+            <h3 id="totalTasks">0</h3>
+            <p>Total Tasks</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon"></div>
+            <h3 id="completedTasks">0</h3>
+            <p>Completed Tasks</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon"></div>
+            <h3 id="pendingTasks">0</h3>
+            <p>Pending Tasks</p>
+        </div>
+    </section>
+
+    <!-- PROGRESS -->
+    <section class="card">
+        <div class="card-heading">
+            <h2> Academic Progress</h2>
+        </div>
+
+        <div class="progress-info">
+            <span>Task Completion</span>
+            <span id="progressPercent">0%</span>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <p class="progress-caption" id="progressCaption">
+            Start completing your tasks to track your progress!
+        </p>
+    </section>
+
+    <!-- ADD TASK: tasks are now added inside a subject folder so there is only one dataset -->
+    <section class="card">
+        <div class="card-heading">
+            <h2>Add New Academic Task</h2>
+        </div>
+        <p class="card-note">Tasks are added inside a subject folder. Open your subjects, choose one, and add a task there. It will show up here automatically.</p>
+        <a class="add-btn" href="subjects.html">Go to My Subjects</a>
+    </section>
+
+    <!-- TASK MANAGEMENT -->
+    <section class="card">
+        <div class="card-heading">
+            <h2> My Academic Tasks</h2>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="All">All</button>
+                <button class="filter-btn" data-filter="Pending">Pending</button>
+                <button class="filter-btn" data-filter="Completed">Completed</button>
+            </div>
+        </div>
+
+        <div class="task-list" id="allTasksList">
+            <div class="empty">No tasks yet. Add your first academic task!</div>
+        </div>
+    </section>
+
+    <!-- DEADLINE MONITOR -->
+    <h2 class="section-title"> Deadline Monitoring</h2>
+
+    <section class="info-grid">
+        <div class="info-box">
+            <h3> Upcoming Deadlines</h3>
+            <ul id="upcomingList">
+                <li>No upcoming deadlines.</li>
+            </ul>
+        </div>
+
+        <div class="info-box">
+            <h3 class="overdue-title"> Overdue Tasks</h3>
+            <ul id="overdueList">
+                <li>No overdue tasks. Great job!
+         </ul>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <h3>QUEZON CITY UNIVERSITY</h3>
+    <p>Student Task Management System</p>
+    <p>Organize Today. Succeed Tomorrow. </p>
+    <p>© 2026 QCU Student Dashboard | All Rights Reserved</p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>
